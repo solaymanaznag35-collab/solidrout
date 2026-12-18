@@ -1,0 +1,33 @@
+backend:
+  name: turbo-github
+  # بعد إنشاء الموقع في Decap Turbo، ضع Site ID مكان النص التالي.
+  turbo_site_id: "PASTE_YOUR_DECAP_TURBO_SITE_ID_HERE"
+
+# الصور تحفظ داخل المستودع وتظهر بروابط نسبية، لتعمل أيضاً على GitHub Pages.
+media_folder: "images/articles"
+public_folder: "images/articles"
+
+locale: "ar"
+show_preview_links: false
+
+collections:
+  - name: "articles"
+    label: "المقالات العلمية"
+    label_singular: "مقال"
+    folder: "articles"
+    create: true
+    extension: "md"
+    format: "frontmatter"
+    slug: "{{slug}}"
+    identifier_field: "title"
+    summary: "{{title}} — {{category}}"
+    sortable_fields: ["date", "title", "category"]
+    fields:
+      - { label: "عنوان المقال", name: "title", widget: "string" }
+      - { label: "تاريخ النشر", name: "date", widget: "datetime", format: "YYYY-MM-DDTHH:mm:ssZ", date_format: "DD/MM/YYYY", time_format: "HH:mm", default: "now" }
+      - { label: "التصنيف", name: "category", widget: "select", options: ["القانون التجاري", "قانون الشركات", "القانون البنكي", "قانون الأعمال", "القانون المغربي", "الاجتهاد القضائي", "أبحاث علمية", "مواضيع عامة"] }
+      - { label: "ملخص المقال", name: "description", widget: "text" }
+      - { label: "الصورة الرئيسية", name: "featured_image", widget: "image", required: false }
+      - { label: "اسم الكاتب", name: "author", widget: "string", default: "الطالب الباحث سليمان ازناك" }
+      - { label: "إظهار المقال للزوار", name: "published", widget: "boolean", default: false, hint: "اتركه غير مفعّل لحفظ المقال كمسودة. فعّله حتى يظهر في الموقع." }
+      - { label: "محتوى المقال", name: "body", widget: "markdown" }
