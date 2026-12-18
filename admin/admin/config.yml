@@ -1,31 +1,12 @@
-backend:
-  name: turbo-github
-  turbo_site_id: "0ed1dac2-be3a-4590-a5fd-2547a32c8265"
-  branch: main
-media_folder: "images/articles"
-public_folder: "images/articles"
-
-locale: "ar"
-show_preview_links: false
-
-collections:
-  - name: "articles"
-    label: "المقالات العلمية"
-    label_singular: "مقال"
-    folder: "articles"
-    create: true
-    extension: "md"
-    format: "frontmatter"
-    slug: "{{slug}}"
-    identifier_field: "title"
-    summary: "{{title}} — {{category}}"
-    sortable_fields: ["date", "title", "category"]
-    fields:
-      - { label: "عنوان المقال", name: "title", widget: "string" }
-      - { label: "تاريخ النشر", name: "date", widget: "datetime", format: "YYYY-MM-DDTHH:mm:ssZ", date_format: "DD/MM/YYYY", time_format: "HH:mm", default: "now" }
-      - { label: "التصنيف", name: "category", widget: "select", options: ["القانون التجاري", "قانون الشركات", "القانون البنكي", "قانون الأعمال", "القانون المغربي", "الاجتهاد القضائي", "أبحاث علمية", "مواضيع عامة"] }
-      - { label: "ملخص المقال", name: "description", widget: "text" }
-      - { label: "الصورة الرئيسية", name: "featured_image", widget: "image", required: false }
-      - { label: "اسم الكاتب", name: "author", widget: "string", default: "الطالب الباحث سليمان ازناك" }
-      - { label: "إظهار المقال للزوار", name: "published", widget: "boolean", default: false, hint: "اتركه غير مفعّل لحفظ المقال كمسودة. فعّله حتى يظهر في الموقع." }
-      - { label: "محتوى المقال", name: "body", widget: "markdown" }
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>إدارة SOLIDROIT</title>
+</head>
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+</body>
+</html>
