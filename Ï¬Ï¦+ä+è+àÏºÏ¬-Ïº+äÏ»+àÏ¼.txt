@@ -1,0 +1,29 @@
+تعليمات دمج صفحات المقالات في موقع SOLIDROIT
+
+1) انسخ الملفات التالية إلى نفس المجلد الذي يوجد فيه index.html و style.css:
+   - articles.css
+   - article1.html
+   - article2.html
+   - article3.html
+
+2) افتح index.html وابحث داخل <head> عن هذا السطر واحذفه لأنه غير صحيح:
+   <link rel="stylesheet" href="script.js">
+   يجب أن يبقى تحميل JavaScript في أسفل الصفحة بهذه الطريقة:
+   <script src="script.js"></script>
+
+3) داخل <head> في index.html، أضف السطر التالي بعد style.css:
+   <link rel="stylesheet" href="articles.css">
+
+4) داخل قسم <section class="section dark-section" id="articles"> غيّر روابط "اقرأ المزيد" الثلاثة كما يلي:
+   المقال الأول: <a href="article1.html">اقرأ المقال ←</a>
+   المقال الثاني: <a href="article2.html">اقرأ المقال ←</a>
+   المقال الثالث: <a href="article3.html">اقرأ المقال ←</a>
+
+5) احفظ الملفات، وافتح index.html محلياً وجرب الروابط. بعد التأكد، ارفع الملفات الأربعة وتعديلات index.html إلى GitHub حتى تظهر في الموقع المنشور.
+
+لإضافة مقال رابع مستقبلاً:
+   - انسخ article3.html وسمِّ النسخة article4.html.
+   - غيّر العنوان والوصف ومحتوى المقال والمراجع.
+   - أضف بطاقة جديدة في cards-grid داخل index.html، واجعل رابطها article4.html.
+
+تنبيه علمي: النصوص داخل الصفحات الثلاث نماذج تمهيدية. راجع وأضف المراجع والنصوص القانونية المغربية المحينة قبل اعتبارها مقالات بحثية نهائية.
