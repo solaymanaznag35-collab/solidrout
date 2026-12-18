@@ -1,0 +1,158 @@
+/* SOLIDROIT - صفحات المقالات العلمية */
+.article-page {
+  min-height: 100vh;
+  background: var(--white, #f7f4ef);
+}
+.article-topbar {
+  background: #171513;
+  border-bottom: 1px solid rgba(198,163,106,.3);
+  color: #f7f4ef;
+}
+.article-topbar-inner {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+.article-brand {
+  color: #c6a36a;
+  font-family: Georgia, serif;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+.article-back {
+  color: #e8d7bd;
+  font-size: 13px;
+}
+.article-back:hover { color: #c6a36a; }
+.article-shell {
+  width: min(900px, 92%);
+  margin: 48px auto 70px;
+}
+.article-header {
+  padding: 38px clamp(22px, 5vw, 55px);
+  color: #fff;
+  background: radial-gradient(ellipse at 85% 15%, #795238 0, #38251d 42%, #171513 100%);
+  border: 1px solid rgba(198,163,106,.35);
+}
+.article-category {
+  display: inline-block;
+  color: #e2c18b;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+.article-header h1 {
+  margin: 0 0 14px;
+  font-size: clamp(28px, 5vw, 43px);
+  line-height: 1.45;
+}
+.article-summary {
+  max-width: 720px;
+  margin: 0;
+  color: #e1d8cf;
+  font-size: 15px;
+}
+.article-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  margin-top: 22px;
+  color: #cbbba7;
+  font-size: 12px;
+}
+.article-body {
+  padding: clamp(24px, 5vw, 55px);
+  background: #fff;
+  border: 1px solid #e5dbcf;
+  border-top: 0;
+  box-shadow: 0 12px 35px rgba(45,32,23,.06);
+}
+.article-body p {
+  color: #514840;
+  font-size: 16px;
+  line-height: 2.15;
+  margin: 0 0 19px;
+}
+.article-body h2 {
+  color: #5b3928;
+  font-size: 23px;
+  margin: 34px 0 12px;
+  padding-right: 13px;
+  border-right: 3px solid #c6a36a;
+}
+.article-body h3 {
+  color: #38251d;
+  font-size: 18px;
+  margin: 24px 0 8px;
+}
+.article-callout {
+  margin: 25px 0;
+  padding: 18px 20px;
+  background: #f4eee6;
+  border-right: 3px solid #c6a36a;
+  color: #5b493b;
+  font-size: 14px;
+}
+.article-sources {
+  margin-top: 36px;
+  padding-top: 20px;
+  border-top: 1px solid #e5dbcf;
+}
+.article-sources h2 { margin-top: 0; }
+.article-sources ol { padding-right: 22px; color: #65594e; font-size: 14px; }
+.article-sources li { margin: 8px 0; }
+.article-author {
+  margin-top: 28px;
+  padding: 18px;
+  background: #f7f4ef;
+  color: #5b3928;
+  font-size: 13px;
+  font-weight: 700;
+}
+.article-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 26px;
+}
+.article-actions a, .article-actions button {
+  display: inline-block;
+  border: 1px solid #5b3928;
+  padding: 10px 17px;
+  background: #5b3928;
+  color: #fff;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+.article-actions a.secondary, .article-actions button.secondary {
+  background: transparent;
+  color: #5b3928;
+}
+.article-actions a:hover, .article-actions button:hover { background: #8a6245; color: #fff; }
+.article-footer {
+  padding: 22px 0;
+  color: #9d9185;
+  background: #171513;
+  text-align: center;
+  font-size: 11px;
+}
+/* تحسين بطاقات المقالات في الصفحة الرئيسية */
+.content-card a { display: inline-block; margin-top: 8px; }
+.content-card a:hover { color: #e2c18b; }
+@media (max-width: 600px) {
+  .article-topbar-inner { min-height: 66px; }
+  .article-shell { margin-top: 25px; }
+  .article-header { padding: 27px 21px; }
+  .article-body { padding: 24px 20px; }
+  .article-body p { font-size: 15px; }
+}
+@media print {
+  .site-header, .article-topbar, .article-actions, .article-footer { display: none !important; }
+  .article-shell { width: 100%; margin: 0; }
+  .article-header, .article-body { box-shadow: none; border: 0; }
+  .article-header { color: #000; background: #fff; }
+  .article-header h1, .article-summary, .article-meta { color: #000; }
+}
