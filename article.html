@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="مقال قانوني على منصة العقل القانوني SOLIDROIT">
+  <title>المقال | العقل القانوني SOLIDROIT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="articles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container article-nav">
+      <a class="article-brand" href="index.html">العقل القانوني <span>· SOLIDROIT</span></a>
+      <a class="article-back" href="index.html#articles">العودة إلى المقالات</a>
+    </div>
+  </header>
+  <main class="container article-page">
+    <p id="articleStatus" class="articles-status">جاري تحميل المقال...</p>
+    <article id="articleContent" hidden>
+      <div class="article-meta"><span id="articleCategory"></span><time id="articleDate"></time></div>
+      <h1 id="articleTitle"></h1>
+      <p id="articleDescription" class="article-description"></p>
+      <p id="articleAuthor" class="article-author"></p>
+      <img id="articleImage" class="article-featured-image" alt="" hidden>
+      <div id="articleBody" class="article-body"></div>
+      <div class="article-bottom"><a href="index.html#articles">← العودة إلى المكتبة القانونية</a><button type="button" onclick="window.print()">طباعة المقال</button></div>
+    </article>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><strong>العقل القانوني · SOLIDROIT</strong><span>© <span id="year"></span> جميع الحقوق محفوظة</span></div></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script type="module" src="article-view.js"></script>
+</body>
+</html>
