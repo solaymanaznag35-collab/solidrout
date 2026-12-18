@@ -1,9 +1,7 @@
 backend:
   name: turbo-github
-  # بعد إنشاء الموقع في Decap Turbo، ضع Site ID مكان النص التالي.
-  turbo_site_id: "PASTE_YOUR_DECAP_TURBO_SITE_ID_HERE"
-
-# الصور تحفظ داخل المستودع وتظهر بروابط نسبية، لتعمل أيضاً على GitHub Pages.
+  turbo_site_id: "0ed1dac2-be3a-4590-a5fd-2547a32c8265"
+  branch: main
 media_folder: "images/articles"
 public_folder: "images/articles"
 
